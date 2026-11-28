@@ -4,7 +4,7 @@
 
 - **Repository**: `/tmp/ai-harness-scorecard`
 - **Languages**: python
-- **Assessed**: 2026-11-27 15:39 UTC
+- **Assessed**: 2026-11-28 14:35 UTC
 - **Checks**: 30/31 passed
 
 ## Summary
