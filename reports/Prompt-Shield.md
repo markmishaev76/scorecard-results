@@ -4,7 +4,7 @@
 
 - **Repository**: `/tmp/Prompt-Shield`
 - **Languages**: python
-- **Assessed**: 2026-11-30 17:29 UTC
+- **Assessed**: 2026-12-02 00:29 UTC
 - **Checks**: 13/31 passed
 
 ## Summary
