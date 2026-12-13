@@ -4,7 +4,7 @@
 
 - **Repository**: `/tmp/slsa-l3-poc`
 - **Languages**: none detected
-- **Assessed**: 2026-12-12 21:06 UTC
+- **Assessed**: 2026-12-13 20:26 UTC
 - **Checks**: 5/31 passed
 
 ## Summary
