@@ -4,7 +4,7 @@
 
 - **Repository**: `/tmp/awesome-llm-security`
 - **Languages**: none detected
-- **Assessed**: 2026-12-23 12:45 UTC
+- **Assessed**: 2026-12-24 12:51 UTC
 - **Checks**: 2/31 passed
 
 ## Summary
